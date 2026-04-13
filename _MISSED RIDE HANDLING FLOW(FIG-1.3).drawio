@@ -1,0 +1,101 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36" version="26.1.3">
+  <diagram name="Page-1" id="YcNX95yxwb6dP2ldzi-G">
+    <mxGraphModel dx="1985" dy="1451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-4" target="Z6m2Ql6yFkUC8V30nRil-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-4" target="Z6m2Ql6yFkUC8V30nRil-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-4" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Missed Ride Handling &amp;amp; Emergency Options&lt;/b&gt;&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="40" width="200" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-5" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;&lt;b&gt;Missed Ride Notification Sent by Tech Team&lt;/b&gt;&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="220" width="170" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-11" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 24px;&quot;&gt;Yes&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-7" target="Z6m2Ql6yFkUC8V30nRil-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-35" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;NO&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-7" target="Z6m2Ql6yFkUC8V30nRil-34">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-7" value="&lt;b&gt;User Responds to Notification?&lt;/b&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="330" y="230" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-10" target="Z6m2Ql6yFkUC8V30nRil-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-10" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;Search for Available Autos&lt;/font&gt;&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="225" y="360" width="90" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-12" target="Z6m2Ql6yFkUC8V30nRil-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-17" value="NO" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-12" target="Z6m2Ql6yFkUC8V30nRil-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-19" value="YES" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-12" target="Z6m2Ql6yFkUC8V30nRil-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-12" value="&lt;b&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Auto Available?&lt;/font&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="530" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-14" target="Z6m2Ql6yFkUC8V30nRil-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-14" value="&lt;b&gt;Assign Nearby Auto &amp;amp; Proceed with Ride&lt;/b&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-29" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;NO&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-16" target="Z6m2Ql6yFkUC8V30nRil-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-31" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;YES&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-16" target="Z6m2Ql6yFkUC8V30nRil-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-16" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;No Auto Available?&lt;/font&gt;&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="30" y="505" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-18" target="Z6m2Ql6yFkUC8V30nRil-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="835" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-18" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;Proceed with School Bus using Subscription Pass&lt;/font&gt;&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="430" y="505" width="180" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-37" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-23" target="Z6m2Ql6yFkUC8V30nRil-36">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-23" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;Confirm Backup Ride &amp;amp; Start Ride&lt;/font&gt;&lt;/b&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="210" y="790" width="120" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-28" value="&lt;b&gt;&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;Emergency Case?&lt;/font&gt;&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="-230" y="480" width="150" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-33" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-30" target="Z6m2Ql6yFkUC8V30nRil-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-30" value="&lt;b&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Allocate Faculty Van for Emergency Transport&lt;/font&gt;&lt;/b&gt;" style="rhombus;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="-10" y="700" width="160" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-39" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Z6m2Ql6yFkUC8V30nRil-34" target="Z6m2Ql6yFkUC8V30nRil-38">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-34" value="&lt;b&gt;&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;No Ride - End Process&lt;/font&gt;&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="540" y="360" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-36" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 24px;&quot;&gt;End&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="230" y="935" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="Z6m2Ql6yFkUC8V30nRil-38" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 24px;&quot;&gt;End&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="680" y="370" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

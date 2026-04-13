@@ -1,0 +1,121 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36" version="26.1.3">
+  <diagram name="Page-1" id="HwLDIjPeKwqqpHHxUCCC">
+    <mxGraphModel dx="1158" dy="2620" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-13" target="0KMUQB-H5UZvVuEHWhLe-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-16" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-13" target="0KMUQB-H5UZvVuEHWhLe-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-18" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-13" target="0KMUQB-H5UZvVuEHWhLe-17">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="80" />
+              <mxPoint x="180" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-13" target="0KMUQB-H5UZvVuEHWhLe-21">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="80" />
+              <mxPoint x="580" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-24" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-13" target="0KMUQB-H5UZvVuEHWhLe-23">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="80" />
+              <mxPoint x="767" y="80" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-27" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="450" y="80" as="sourcePoint" />
+            <mxPoint x="1019.9999999999998" y="320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-13" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Captain (Driver) Flow&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="-10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-14" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Submit Documents for Verification&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-17" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;&quot;Captain Registration &amp;amp; Verification&quot;&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-21" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Profile Approved by System&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-23" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Receive Ride Requests&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="707" y="250" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-29" value="&lt;font style=&quot;font-size: 12px;&quot;&gt;yes&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-26" target="0KMUQB-H5UZvVuEHWhLe-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-31" value="&lt;font style=&quot;font-size: 18px;&quot;&gt;No&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-26" target="0KMUQB-H5UZvVuEHWhLe-30">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-26" value="&lt;font face=&quot;Times New Roman&quot; style=&quot;font-size: 14px;&quot;&gt;Primary Captain Available?&quot;&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="950" y="260" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-28" target="0KMUQB-H5UZvVuEHWhLe-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-28" value="&lt;font face=&quot;Times New Roman&quot;&gt;Accept Ride &amp;amp; Confirm Arrival&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="810" y="370" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-30" target="0KMUQB-H5UZvVuEHWhLe-28">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-30" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;50% Backup Captain Allocation&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="1150" y="370" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-36" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-33" target="0KMUQB-H5UZvVuEHWhLe-35">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-33" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;Send &#39;Ready to Pickup&#39; Signal&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="540" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-35" target="0KMUQB-H5UZvVuEHWhLe-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-35" value="&lt;font style=&quot;font-size: 14px;&quot; face=&quot;Times New Roman&quot;&gt;OTP Verification at Pickup&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="680" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-40" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Yes&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-37" target="0KMUQB-H5UZvVuEHWhLe-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-42" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;No&lt;/font&gt;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-37" target="0KMUQB-H5UZvVuEHWhLe-41">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-37" value="&lt;font face=&quot;Times New Roman&quot;&gt;Valid OTP?&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="790" y="820" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-44" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-39" target="0KMUQB-H5UZvVuEHWhLe-43">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-39" value="&lt;font face=&quot;Times New Roman&quot;&gt;Commence Ride with GPS Tracking&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="940" width="80" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-41" value="&lt;font face=&quot;Times New Roman&quot;&gt;&quot;Ride Cancelled - Invalid OTP&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="960" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-46" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="0KMUQB-H5UZvVuEHWhLe-43" target="0KMUQB-H5UZvVuEHWhLe-45">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-43" value="&lt;font face=&quot;Times New Roman&quot;&gt;Drop-Off &amp;amp; Ride Completion&lt;/font&gt;" style="whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="1140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="0KMUQB-H5UZvVuEHWhLe-45" value="&lt;font face=&quot;Times New Roman&quot;&gt;END&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;rounded=1;" vertex="1" parent="1">
+          <mxGeometry x="640" y="1270" width="80" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
